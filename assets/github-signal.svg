@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 138" width="100%" role="img" aria-label="GitHub Signal Overview for Farrel MFSA01">
+  <defs>
+    <linearGradient id="sigBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="50%" stop-color="#140A0E" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <style>
+      .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 600; fill: #FDA4AF; letter-spacing: 1.2px; }
+      .val { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #F9FAFB; }
+      .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #9CA3AF; }
+      .hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #9CA3AF; letter-spacing: 1.4px; }
+      .dot { animation: blink 2s ease-in-out infinite; }
+      @keyframes blink {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="136" rx="14" fill="url(#sigBg)" stroke="#3B1520" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="28" y="30" class="hdr">GITHUB SIGNAL // MFSA01</text>
+  <circle cx="792" cy="26" r="4" fill="#E11D48" class="dot" />
+  <text x="804" y="30" class="hdr" fill="#FDA4AF">ACTIVE</text>
+
+  <!-- Card 1 -->
+  <rect x="28" y="44" width="268" height="74" rx="10" fill="#141014" stroke="#5C1D2E" stroke-width="1.2" />
+  <text x="44" y="66" class="lbl">CORE STACK</text>
+  <text x="44" y="90" class="val">Web &amp; Mobile</text>
+  <text x="44" y="108" class="sub">Next.js · Laravel · Flutter</text>
+
+  <!-- Card 2 -->
+  <rect x="316" y="44" width="268" height="74" rx="10" fill="#181014" stroke="#9F1239" stroke-width="1.3" />
+  <text x="332" y="66" class="lbl">NEXT MILESTONE</text>
+  <text x="332" y="90" class="val">AI-Native &amp; Rust</text>
+  <text x="332" y="108" class="sub">Python · AI Apps · Systems</text>
+
+  <!-- Card 3 -->
+  <rect x="604" y="44" width="268" height="74" rx="10" fill="#141014" stroke="#5C1D2E" stroke-width="1.2" />
+  <text x="620" y="66" class="lbl">AVAILABILITY</text>
+  <text x="620" y="90" class="val">Open to Work</text>
+  <text x="620" y="108" class="sub">WFA/WFH · Freelance · OSS</text>
+</svg>

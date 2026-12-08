@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <h1>Farrel</h1>
+  <h1>Muhammad Farrel</h1>
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=E11D48&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer;Aspiring+AI-Native+Engineer;Exploring+Laravel%2C+Rust+%26+Flutter+%2F+Dart;Open+for+WFA%2FWFH%2C+Freelance+%26+Part-Time" alt="Animated introduction" />
   </a>
@@ -91,10 +91,46 @@ Ganti judul, deskripsi, dan badge di atas dengan link repo Anda, contoh:
 
 ## Aktivitas GitHub
 
+<p align="center">
+  <a href="https://github.com/MFSA01?tab=followers"><img src="https://img.shields.io/github/followers/MFSA01?style=for-the-badge&logo=github&label=Followers&color=18181B&labelColor=9F1239" alt="GitHub Followers" /></a>
+  <a href="https://github.com/MFSA01?tab=repositories"><img src="https://img.shields.io/badge/Repositories-MFSA01-18181B?style=for-the-badge&logo=github&labelColor=881337" alt="GitHub Repositories" /></a>
+</p>
+
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MFSA01&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E11D48&icon_color=E11D48&text_color=E5E7EB" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MFSA01&layout=compact&hide_border=true&bg_color=0D1117&title_color=E11D48&text_color=E5E7EB" alt="Top Languages" />
+  <img src="./assets/github-signal.svg" alt="GitHub Signal Overview for Farrel MFSA01" width="100%" />
 </div>
+
+<!--
+===========================================================================
+CARA 2 (OPSIONAL): AUTO-GENERATE STATISTIK GITHUB VIA GITHUB ACTIONS
+===========================================================================
+Jika sewaktu-waktu ingin statistik commit/bahasa otomatis tanpa server luar:
+1. Buat file `.github/workflows/metrics.yml` di repo MFSA01/MFSA01 dengan isi:
+
+name: GitHub Metrics
+on:
+  schedule: [{cron: "0 0 * * *"}]
+  workflow_dispatch:
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: assets/github-metrics.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Jakarta
+          plugin_languages: yes
+          plugin_languages_limit: 6
+
+2. Setelah workflow berjalan dan menghasilkan `assets/github-metrics.svg`,
+   ganti/tambahkan baris gambar di atas dengan:
+   <img src="./assets/github-metrics.svg" alt="GitHub Metrics" width="100%" />
+===========================================================================
+-->
 
 ---
 
