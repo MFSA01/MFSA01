@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="100%" role="img" aria-label="Build Clean. Integrate AI. Ship Fast.">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="50%" stop-color="#170B10" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <linearGradient id="scanLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#881337" stop-opacity="0" />
+      <stop offset="50%" stop-color="#E11D48" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#881337" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .tagline { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 14px; font-weight: 700; fill: #F9FAFB; letter-spacing: 2px; }
+      .meta { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #FDA4AF; letter-spacing: 1px; }
+      .scanner { animation: sweep 3.6s ease-in-out infinite; }
+      @keyframes sweep {
+        0% { transform: translateX(-260px); }
+        50% { transform: translateX(620px); }
+        100% { transform: translateX(-260px); }
+      }
+    </style>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="82" rx="12" />
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="82" rx="12" fill="url(#footerBg)" stroke="#3B1520" stroke-width="1.5" />
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="1" width="280" height="2.5" fill="url(#scanLine)" class="scanner" />
+  </g>
+
+  <text x="450" y="39" text-anchor="middle" class="tagline">BUILD CLEAN. INTEGRATE AI. SHIP FAST.</text>
+  <text x="450" y="60" text-anchor="middle" class="meta">FARREL · MFSA01 · WEB &amp; MOBILE DEVELOPER</text>
+</svg>
