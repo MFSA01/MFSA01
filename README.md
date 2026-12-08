@@ -86,7 +86,7 @@ Ganti nama proyek, deskripsi, tech stack, dan tambahkan link seperti:
 
 [![Email](https://img.shields.io/badge/Email-farrelgading26%40gmail.com-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:farrelgading26@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Coming%20Soon-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](#)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Coming%20Soon-18181B?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://farreldev.my.id)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-18181B?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://farreldev.my.id)
 <!--
 Panduan mengisi tautan sosial media:
 1. LinkedIn: ganti `#` di akhir baris LinkedIn dengan URL profil Anda, dan ubah `Coming%20Soon` menjadi nama/handle Anda.
